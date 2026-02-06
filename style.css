@@ -1,0 +1,157 @@
+
+.login
+{
+    border-radius: 30px;
+    padding: 12px;
+    font-size: clamp(1rem, 1.1vw, 1.1rem);
+    min-width: clamp(10rem, 30vw, 40rem);
+    margin-bottom: 30px;
+    border: none;
+    box-shadow: 0px 5px 5px rgba(165, 164, 164, 0.411);
+    background-color: rgba(255, 255, 255, 0.418);
+    height: 20px;
+    align-self: center;
+   
+}
+
+.title
+{
+    text-align: center;
+    
+}
+
+
+
+
+.all
+{       
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    border: solid 5px rgb(110, 110, 110);
+    padding: clamp(2rem, 3vw, 3rem);
+    border-radius: 10px;
+    background: linear-gradient(to left, yellow, red);
+
+   
+   
+   
+}
+
+
+
+#email
+{
+    grid-row: 2 / -4;
+    grid-column: 1 / 4;
+}
+
+#password
+{
+    grid-row: 3 / -3;
+    grid-column: 1 / 4;
+}
+
+.submit
+{
+    width: clamp(7rem, 9vw, 9rem);
+    grid-column: 2 / 3;
+    grid-row: 4 / 4;
+    justify-self: center;
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.418);
+    color: black;
+    box-shadow: 0px 5px 5px rgba(165, 164, 164, 0.411);
+    cursor: pointer;
+    height: 50px;
+    align-self: center;
+}
+
+.registration
+{
+    width: clamp(7rem, 9vw, 9rem);
+    grid-column: 2 / 3;
+    grid-row: 3 / 3;
+    justify-self: center;
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.418);
+    color: black;
+    box-shadow: 0px 5px 5px rgba(165, 164, 164, 0.411);
+    cursor: pointer;
+    height: 50px;
+    align-self: center;
+}
+
+.registration:hover
+{
+    background-color: rgba(255, 255, 255, 0.76);
+    color: black;
+}
+
+
+.submit:hover
+{
+    background-color: rgba(255, 255, 255, 0.76);
+    color: black;
+}
+
+
+.title
+{
+    font-size: clamp(3rem, 4vw, 4rem);
+    font-family:Arial;
+    font-variant: small-caps;
+
+    
+}
+
+
+.forget
+{
+    grid-column: 3 / 4;
+    grid-row: 4 / 4;
+    align-self: center;
+    justify-self: center;
+    cursor: pointer;
+
+    
+}
+
+
+.checkbox
+{
+    grid-column: 1 / 2;
+    grid-row: 4 / 4;
+    padding: 10px;
+    align-self: center;
+    justify-self: center;
+    display: flex;
+    gap: 15px;
+    
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, rgba(251, 255, 0, 0.671), rgba(255, 0, 0, 0.356));
+    
+
+}
+
+
+@media (max-width:570px)
+{
+    .forget{
+        margin-left: 30px;
+    }
+
+    .checkbox{
+        margin-right: 30px;
+    }
+}
